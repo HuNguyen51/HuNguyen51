@@ -12,10 +12,10 @@
 
 <!-- ============================== VIETNAMESE VERSION ============================== -->
 
-<a name="phiên-bản-tiếng-việt"></a>
+<!-- <a name="phiên-bản-tiếng-việt"></a>
 
 <h1 align="center">Xin chào 👋, tôi là Nguyễn Hưng</h1>
-<h3 align="center">Đây là trang Github cá nhân của tôi</h3>
+<h3 align="center">Đây là trang Github cá nhân của tôi</h3> -->
 
 <!-- ============================== ENGLISH VERSION ============================== -->
 
