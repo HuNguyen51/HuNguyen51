@@ -113,9 +113,9 @@
 
 ---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hunguyen51&show_icons=true&locale=en&layout=compact" alt="hunguyen51" /></p>
+<!-- <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hunguyen51&show_icons=true&locale=en&layout=compact" alt="hunguyen51" /></p> -->
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=hunguyen51&show_icons=true&locale=en" alt="hunguyen51" /></p>
+<!-- <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=hunguyen51&show_icons=true&locale=en" alt="hunguyen51" /></p> -->
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=hunguyen51&" alt="hunguyen51" /></p>
 
